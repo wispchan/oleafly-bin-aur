@@ -82,7 +82,7 @@ sudo pacman -S --needed base-devel minisign
 ### Build and Install Locally
 
 ```bash
-git clone https://github.com/LYB926/oleafly-bin-aur.git
+git clone https://github.com/wispchan/oleafly-bin-aur.git
 cd oleafly-bin-aur
 ./verify-build.sh
 makepkg -si
